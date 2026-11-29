@@ -1,0 +1,5 @@
+keep-me-in-the-loop · Copyright (c) 2026 Marco Tesselli
+Licensed under CC BY-NC-SA 4.0 with an additional permission for professional use.
+You can use and adapt the skill in your own professional work, including paid work.
+You can't sell it, charge for providing or installing it, or include it in paid products, courses, subscriptions or services.
+Full terms: https://github.com/marcotesselli/keep-me-in-the-loop/blob/main/LICENSE
