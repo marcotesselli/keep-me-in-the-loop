@@ -85,6 +85,7 @@ La skill è stata progettata in un progetto Claude, passo per passo, con una rev
 - **Resa autonoma.** Una prima bozza la legava a un'abitudine personale dell'autore per prendere appunti. È stata tolta: la skill deve funzionare per chiunque, senza preparazione.
 - **Cambio di paradigma.** Verificando la piattaforma è emerso che una skill non può leggere per intero le chat passate di un Progetto. Un tutor che ignora il pregresso non è un tutor, quindi ora la skill parte a inizio progetto e tiene una traccia da lì. Il recap sui progetti senza traccia resta, con affidabilità dichiarata.
 - **Neutra rispetto alla professione.** I punti si ricavano sempre dal progetto reale, mai da un elenco predefinito.
+- **Nata dal lavoro vero.** La skill è nuova, l'abitudine che formalizza no. Da settembre 2026, nei progetti di lavoro reali (design UI per clienti, handoff dal design al codice, progettazione per una fase di presale, audit di accessibilità), l'autore tiene le decisioni in un file di progetto, con la fonte e chi le ha prese. La skill trasforma questa abitudine in qualcosa che può usare chiunque.
 
 ## Test
 

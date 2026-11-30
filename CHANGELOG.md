@@ -7,7 +7,7 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 License change, skill unchanged.
 
 ### Changed
-- License changed from MIT to CC BY-NC-SA 4.0, with an additional permission for professional use (including paid work) and a clarification of what NonCommercial means for this work. Releases up to 1.4.0 were published under MIT.
+- License changed from MIT to CC BY-NC-SA 4.0, with an additional permission for professional use (including paid work) and a clarification of what NonCommercial means for this work.
 - README: disclaimer added.
 - `LICENSE.txt` with a short license notice added inside the skill folder, so it travels with the ZIP.
 

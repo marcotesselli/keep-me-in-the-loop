@@ -85,6 +85,7 @@ The skill was designed in a Claude project, step by step, with a review after ea
 - **Kept independent.** An early draft tied it to the author's personal note-taking routine. That was removed: the skill must work for anyone, with no prior setup.
 - **Paradigm change.** Verifying the platform showed that a skill can't read past Project chats in full. A tutor who ignores the history is no tutor, so the skill now starts at the beginning of a project and keeps a log from there. Recap on unlogged projects stays, with reliability declared.
 - **Profession-neutral.** Topics are always derived from the actual project, never from a predefined list.
+- **Rooted in real work.** The skill is new, but the habit it formalises is not. On real work projects since September 2026 (client UI design, design-to-code handoff, presale design, accessibility audits) the author has kept decisions in a project file with their source and who took them. The skill turns that habit into something anyone can use.
 
 ## Testing
 
